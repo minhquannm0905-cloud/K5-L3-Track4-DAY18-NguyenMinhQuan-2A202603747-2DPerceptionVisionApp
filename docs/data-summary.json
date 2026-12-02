@@ -1,0 +1,23 @@
+{
+  "train": {
+    "metal": 70,
+    "glass": 69,
+    "paper": 70,
+    "plastic": 70,
+    "clothes": 70
+  },
+  "val": {
+    "metal": 15,
+    "glass": 16,
+    "paper": 15,
+    "plastic": 15,
+    "clothes": 15
+  },
+  "test": {
+    "metal": 15,
+    "glass": 16,
+    "paper": 15,
+    "plastic": 14,
+    "clothes": 15
+  }
+}

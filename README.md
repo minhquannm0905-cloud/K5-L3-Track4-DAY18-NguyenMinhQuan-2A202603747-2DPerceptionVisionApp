@@ -1,5 +1,7 @@
 # Lab N18 · App thị giác của riêng bạn
 
+> Bài làm: [Phân loại rác tại bàn](REPORT.md), fine-tune YOLO classification trên 5 lớp từ Garbage Classification V2. Kết quả test, phân tích lỗi và demo ở [REPORT.md](REPORT.md); cách chạy ở [PROJECT.md](PROJECT.md).
+
 **K5 · L3 · Track 4 · Day 18.** Làm cá nhân hoặc theo nhóm. Thời lượng trên lớp là 2 giờ.
 
 Tự chuẩn bị một bộ dữ liệu, train hoặc fine-tune mô hình trên bộ đó, rồi làm app dùng mô hình để đếm, cảnh báo hoặc hỗ trợ một quyết định. Xem [checkpoint](CHECKPOINTS.md), [quy định](RULES.md), [cách nộp](SUBMISSION.md) và [rubric](RUBRIC.md).

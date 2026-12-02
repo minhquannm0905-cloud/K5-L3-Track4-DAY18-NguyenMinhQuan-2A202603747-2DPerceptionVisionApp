@@ -1,0 +1,139 @@
+{
+  "split": "test",
+  "threshold": 0.75,
+  "images": 75,
+  "accuracy": 0.84,
+  "macro_f1": 0.8371266427718039,
+  "coverage": 0.8666666666666667,
+  "accepted_accuracy": 0.9230769230769231,
+  "errors": 12,
+  "per_class": {
+    "metal": {
+      "precision": 0.8235294117647058,
+      "recall": 0.9333333333333333,
+      "f1": 0.8749999999999999,
+      "support": 15
+    },
+    "glass": {
+      "precision": 0.9285714285714286,
+      "recall": 0.8125,
+      "f1": 0.8666666666666666,
+      "support": 16
+    },
+    "paper": {
+      "precision": 0.8333333333333334,
+      "recall": 0.6666666666666666,
+      "f1": 0.7407407407407408,
+      "support": 15
+    },
+    "plastic": {
+      "precision": 0.75,
+      "recall": 0.8571428571428571,
+      "f1": 0.7999999999999999,
+      "support": 14
+    },
+    "clothes": {
+      "precision": 0.875,
+      "recall": 0.9333333333333333,
+      "f1": 0.9032258064516129,
+      "support": 15
+    }
+  },
+  "true_counts": {
+    "metal": 15,
+    "glass": 16,
+    "paper": 15,
+    "plastic": 14,
+    "clothes": 15
+  },
+  "confusion_matrix": {
+    "metal": {
+      "metal": 14,
+      "glass": 0,
+      "paper": 0,
+      "plastic": 1,
+      "clothes": 0
+    },
+    "glass": {
+      "metal": 1,
+      "glass": 13,
+      "paper": 1,
+      "plastic": 1,
+      "clothes": 0
+    },
+    "paper": {
+      "metal": 1,
+      "glass": 0,
+      "paper": 10,
+      "plastic": 2,
+      "clothes": 2
+    },
+    "plastic": {
+      "metal": 1,
+      "glass": 1,
+      "paper": 0,
+      "plastic": 12,
+      "clothes": 0
+    },
+    "clothes": {
+      "metal": 0,
+      "glass": 0,
+      "paper": 1,
+      "plastic": 0,
+      "clothes": 14
+    }
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 0.5,
+      "coverage": 0.9733333333333334,
+      "accepted_accuracy": 0.863013698630137
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.9733333333333334,
+      "accepted_accuracy": 0.863013698630137
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.9733333333333334,
+      "accepted_accuracy": 0.863013698630137
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.96,
+      "accepted_accuracy": 0.8611111111111112
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.8933333333333333,
+      "accepted_accuracy": 0.9104477611940298
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.8666666666666667,
+      "accepted_accuracy": 0.9230769230769231
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.8533333333333334,
+      "accepted_accuracy": 0.9375
+    },
+    {
+      "threshold": 0.85,
+      "coverage": 0.8,
+      "accepted_accuracy": 0.9666666666666667
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.7466666666666667,
+      "accepted_accuracy": 0.9821428571428571
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.6533333333333333,
+      "accepted_accuracy": 1.0
+    }
+  ]
+}
+Saved C:\AI20K-Track4\K5-L3-Track4-DAY18-NguyenMinhQuan-2A202603747-2DPerceptionVisionApp\docs\test-metrics.json. Inspect false rows in docs/test-predictions.csv.

@@ -6,3 +6,7 @@ runs/
 .env
 dataset/labels/*.cache
 /yolo26n.pt
+/yolo26n-cls.pt
+.uv-cache/
+data/processed/
+data/kaggle/
